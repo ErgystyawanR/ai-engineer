@@ -1,4 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-05_project_kecil/data/
+.pytest_cache/
+modul_1_python_for_ai_engineering/minggu_02_functions_modules/proyek_cli_buku_tugas/data/
+modul_1_python_for_ai_engineering/minggu_04_async_api/proyek_rest_api/data/
